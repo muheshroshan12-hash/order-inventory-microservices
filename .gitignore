@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+**/.idea/
+**/target/
+**/.DS_Store
+**/*.iml
+Order inventory-Micro-kafka*/
